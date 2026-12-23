@@ -95,6 +95,4 @@ because Dana SHaw is in IT she will need to unlock accounts and reset passwords 
 
 1. Assigning The role
 i will do this by going to the security menu on the admin console> click on admionstrtors > add  add adminitrator thae at this point i can add Dana Shaw as an amonstratorand i will give her the Helpdesk Admin role. Then i click save.
-<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/6e3d6e77-6904-4415-a5cb-4f1d7c060895" />
-
- 
+ana D w 
