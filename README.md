@@ -87,4 +87,14 @@ Everything looks good, so I will go ahead and activate the rules.
 Now you can see that all users are assigned to their groups.
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/cdd904d0-1861-4269-8ac6-7f0e79401f29" />
 Dana Shaw of the IT department didn't get assigned a group initially because of a typo. I had to copy and paste the department I assigned to her in her profile and edit the rule's if function. This shows why rules aren't active right away after creation.
+All of my users are grouped by role, which makes this role-based access control (RBAC)
 
+- PART 2
+least privilege
+because Dana SHaw is in IT she will need to unlock accounts and reset passwords ONLY she shouldnt be able to change security settings.
+
+1. Assigning The role
+i will do this by going to the security menu on the admin console> click on admionstrtors > add  add adminitrator thae at this point i can add Dana Shaw as an amonstratorand i will give her the Helpdesk Admin role. Then i click save.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/6e3d6e77-6904-4415-a5cb-4f1d7c060895" />
+
+ 
