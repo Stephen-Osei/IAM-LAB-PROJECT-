@@ -95,4 +95,52 @@ because Dana SHaw is in IT she will need to unlock accounts and reset passwords 
 
 1. Assigning The role
 i will do this by going to the security menu on the admin console> click on admionstrtors > add  add adminitrator thae at this point i can add Dana Shaw as an amonstratorand i will give her the Helpdesk Admin role. Then i click save.
-ana D w 
+ Pop ups have to be activated or allowed for to assign admins if not the platform  wont allow you to.
+now Dana Shaw is an Helpdesk Admin
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/426fa967-02b9-49f0-9b7d-596c710a9750" />
+
+2. Testing Danas Admin Account
+ Now I will open another browser window sign in to my OKTA account as Dana sey her a new password and MFA then open her admin console.
+
+I will do this by going to my trial-7152967.okta.com because this is my org with OKTA then i will type in Dana's username and temporary
+password
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/18b41059-3f68-433e-b782-9d422595c344" />
+after loging in as Dana im prompted to change my password just like i assigned when i was creating users earlier
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/dcab7cff-34cb-4c9b-8850-33cc087e37f0" />
+now that i ahve created a new password i will authenticate here again through the OKTA verify application for fufil my MFA goal.
+<img width="1206" height="2622" alt="image" src="https://github.com/user-attachments/assets/de20568a-ccb0-4536-a193-66b9cc1b51c5" />
+Now i have added Dana Shaws account to the OKTA verify application.
+
+
+This is Dana Shaws dashboard 
+What she can do
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/fbd0f6bc-129a-4960-866d-f8eedf323983" />
+its is noticable that danas account looks very differnt from mine and its also obvious that hers access and contorls are limmited compared to my account
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/5de46065-50a9-4724-8f0a-7099d45a0770" />
+after going to directory its seen that she can reset passwords 
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/59cc3f6d-e840-477f-b46a-577928774b03" />
+after clicking on the more actions drop down menu it can be seen she has the ability to unlock accounts as well 
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/5563b304-9a1c-417d-8f99-3617a36fa27f" />
+ she also has access to devices and the ability to mangage them as well
+ <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/36f73e9e-7e14-4f83-b730-441428308900" />
+
+ what she cant do
+ she doesnt have a security menu or policy settings 
+ i noticed she also cant add people either
+
+ # PART3
+PASSWORD POLICIES 
+ in this part i will be creating password policies for the users 
+ the requiremts will be a strong password and a lock out after 5 wrong repeated guesses 
+
+to do this i will go to security> authenticators then i will find passwords and choose actions then click on edit to add a new password policy. I will name it clinic staff and i will assign it to all my departments.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/3bc333fb-50b3-4fce-b201-ee37ef1f97ac" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/b4a09d62-d948-497d-88c7-ecceb5b4ee3f" />
+in the passwords requiremnt i retricted the use of common passwords to prevent password attacks like dictionary,brute force and rainbow attacks form becoming easily sucssful
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/4f6ca93f-2b8d-47de-b799-3854f97fa434" />
+and this is the password security i enforced 
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/03628d34-a2aa-4f20-b673-02aa190cdee1" />
+i will name the rule "Staff Password rule" and keep the settings at default
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/777543a9-bb98-4502-8928-1253edee5b81" />
+# PART 2
+
