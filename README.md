@@ -129,7 +129,7 @@ after clicking on the more actions drop down menu it can be seen she has the abi
  i noticed she also cant add people either
 
  # PART3
-PASSWORD POLICIES 
+1. PASSWORD POLICIES 
  in this part i will be creating password policies for the users 
  the requiremts will be a strong password and a lock out after 5 wrong repeated guesses 
 
@@ -142,5 +142,30 @@ and this is the password security i enforced
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/03628d34-a2aa-4f20-b673-02aa190cdee1" />
 i will name the rule "Staff Password rule" and keep the settings at default
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/777543a9-bb98-4502-8928-1253edee5b81" />
-# PART 2
+
+2. TESTING PASSWORD RULES
+now im about to put the password rules to the test
+my test subject will be Ava Brown i will log in as  her to change her password. one that doesnt follow the policy to see the results to see if it works.
+after useing the password summer2026 i get a notification that the requirements were not met. this means my password rule is in effect.
+it also list the requirments for the password.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/9214aee2-c3c3-464b-a857-952c98063cc2" />
+
+3. TESTING LOCKOUT
+now i will test the lockout on Ava by making 5 consecutive wrong attempts.
+
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/566c41cd-b1ab-405d-bdbd-7b00a39f7201" />
+after the 5th attampt to sign in the message above appears and going back to the log in screen will tell Ava that she is unable to sign in
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/1df590ad-0b85-43e5-84bc-ca649126021d" />
+this means the lockout policy is working as well.
+
+# PART4
+MFA WITH OKTA VERIFY
+in this part i will make every staff member set up OKTA verfiy and make it a requriemnt every time they sign in. I will use the push notification for this MFA
+
+1. CHECKING AUTHENTICATORS
+i will do this by going to security on the admin console> go to authenticators> and enrollment tab> then i will click on add policy,to be able to add authenticators.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/53311e4f-7e16-44b5-8c03-5d00ceb2ebd9" />
+i have assiging OKTA verfy as required and that applies to all of my departments/ groups.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/2a16b2a7-96bc-4d1a-ae97-38144897d639" />
+and i will keep the rule at defaults
 
