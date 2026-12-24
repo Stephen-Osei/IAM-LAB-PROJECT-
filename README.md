@@ -203,4 +203,10 @@ now i have added Bens account to the OKTA verfiy account and i should be able to
 so now i will reactivate the policies i deactivaed and test the policiy.
 so i get a notification that an additional form of authentication is required to login so this menas it works.
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/6d039972-aa05-408b-84e9-b5c376793b31" />
-
+ 
+# PART5
+APP ACCESS BY GROUP
+i will be adding apps to my orgnizatiion and give each department the apps they need. 
+1. ADDING A BOOKMARK APP FOR IT
+i will go to applications> applications go through the app catalog and search for the bookmark App the i will click on add integration.
+I will name it helpdesk tickets 
