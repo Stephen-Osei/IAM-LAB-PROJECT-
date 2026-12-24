@@ -169,3 +169,38 @@ i have assiging OKTA verfy as required and that applies to all of my departments
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/2a16b2a7-96bc-4d1a-ae97-38144897d639" />
 and i will keep the rule at defaults
 
+2. REQURING MFA AT EVERY LOGIN
+to do this i will go to the admin console and go to global session policy in the security menu.
+
+to create the policy i will click on add policy and i will name it "MFA at every sign in" and i wll assign it to all of my groups 
+   
+   <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/bb03ae76-469e-4ecd-afc1-513ac1f76035" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/d7f6a680-69ab-40ae-82dc-6e5482090a9c" />
+after the creating the ploicy i will add a rule that allows all users to login from anywhere,makes MFA a requirement and prompts users to for MFA at every login
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/688853ae-7571-45ad-b7d8-c7b9e195b3f7" />
+most of the configurations are default the only thing i had to chnage was the "users will be prompted to for MFA".
+Now the policy has been created 
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/759ffbe5-f6c9-4a61-b693-754985a27110" />
+
+3. ENROLLING AS A USER & TESTING
+now i will login in a differnt tab as Ben Ortiz to test it.
+i wasnt able to log in as Ben Ortiz for some reason so now i will troubleshoot and figure out why. so i can proced with my testing
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/4fd4f190-278c-4501-b170-d616e67ea99f" />
+so taking a look at the admin console it dosnt look like hes locked out
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/75fc10dd-9919-47af-9e1d-433790005176" />
+so now i think it probaly one of the rules that i created
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/44ff65d0-7c59-44c8-9a02-d1b1ef43439e" />
+now looking at the rule its allowed so this means its working. i dint think that can be the problem but since MFA is required and i havent set up an MFA for Ben Ortiz to verify on OKTA verfy i will deactived the rule instead of editing the rule then i will try again and see if it works.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/cf3007d3-c443-4f16-ab8d-6c0d50e6c821" />
+now that the rule is inactive i will try once again.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/a3b9d6f4-d8e2-4330-b306-17965e5bd8c0" />
+still not working
+so now i will try something else i will go to the authenticators and deactivate the Clinic staff MFA ploicy and see what happens to prevent edits.
+ <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/2494bb51-c448-488b-89d5-43c1df8365c8" />
+after deactivating the policy I was able to log into Bens account. now i will set a new password for ben and add his account to the  OKTA verify app
+<img width="1206" height="2622" alt="image" src="https://github.com/user-attachments/assets/0f194ca6-7ff9-4f4d-ad40-70ba3e4b2fcb" />
+now i have added Bens account to the OKTA verfiy account and i should be able to log into his account.
+so now i will reactivate the policies i deactivaed and test the policiy.
+so i get a notification that an additional form of authentication is required to login so this menas it works.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/6d039972-aa05-408b-84e9-b5c376793b31" />
+
