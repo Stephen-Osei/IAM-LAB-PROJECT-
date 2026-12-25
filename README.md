@@ -208,5 +208,24 @@ so i get a notification that an additional form of authentication is required to
 APP ACCESS BY GROUP
 i will be adding apps to my orgnizatiion and give each department the apps they need. 
 1. ADDING A BOOKMARK APP FOR IT
-i will go to applications> applications go through the app catalog and search for the bookmark App the i will click on add integration.
-I will name it helpdesk tickets 
+i will go to application and resouces on the admin console> go to applications and the browse App catalog
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/43387502-cc07-4520-a376-f196872898ea" />
+i will be using the bookmark app i will add the integration
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/646cf2f1-839a-4d22-932b-ed717a728905" />
+i will label it "Help Desk Tickets"
+now that it is acttive i will assign it to IT ONLY because Dana Shaw is the help desk admin and she is the one fit of this app for her job.
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/c94cbad7-6d12-4c40-8b41-896857590d79" />
+2.ASSIGNING AN APP FOR THE REST OF THE DEPARTMENTS
+ now i will add another bookmark app for the rest of the departments and i will name it Clinical iNTRANET
+The clinical Intranet app has been assigned to everyone
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/26a1032e-4254-460c-ae3c-366b86b806b9" />
+the everyone group is excluded because it inclued everyone in the org.even one not in the department.
+4. COMPARING DASHBOARDS
+This is Dana shaws dashboard and she has access to both apps
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/24e1f87c-8778-43e0-a632-705997af3a7e" />
+and this is Ben Ortizs dashboard he only has one app
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/606939ba-15bc-46de-b58f-2bda84ea89cb" />
+so now each departments access comes from thier group and not by by setting it up for each person.
+
+# PART 6
+in this part i will create some helpdesk ticket scearios in the admin console to simulte a real time helpdesk ticket.
